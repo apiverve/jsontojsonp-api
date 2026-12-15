@@ -4,6 +4,6 @@ require_relative "apiverve_jsontojsonp/client"
 
 module APIVerve
   module Jsontojsonp
-    VERSION = "1.2.7"
+    VERSION = "1.2.8"
   end
 end
